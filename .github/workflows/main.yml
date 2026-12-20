@@ -23,8 +23,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir -p project
-          unzip -o "OTCSureshotAI_AndroidProject (1).zip" -d project
-
+          unzip -o "hh.zip" -d project
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
